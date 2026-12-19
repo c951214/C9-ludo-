@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "C9 Ludo",
+  "short_name": "C9 Ludo",
+  "description": "C9 Ludo HD mobile multiplayer Ludo & Voice Rooms app.",
+  "theme_color": "#064A2F",
+  "background_color": "#064A2F",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "icons/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
